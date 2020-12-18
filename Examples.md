@@ -1,1 +1,0 @@
-Examples added by users, you might also want to check out [https://www.jstree.com](https://www.jstree.com) and the [homepage of this repo](https://github.com/vakata/jstree/blob/master/README.md)
